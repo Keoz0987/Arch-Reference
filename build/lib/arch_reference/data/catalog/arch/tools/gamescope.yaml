@@ -1,0 +1,21 @@
+id: gamescope
+name: Gamescope
+category: Jogos
+summary: Micro-compositor para jogos, com controle de resolução, escala e taxa de quadros.
+tags:
+- jogos
+- gaming
+- compositor
+- fps
+- steam
+packages:
+- name: gamescope
+  repo: extra
+  role: essential
+docs:
+- title: Gamescope
+  url: https://wiki.archlinux.org/title/Gamescope
+notes:
+- A configuração depende do ambiente gráfico e da forma de inicialização do jogo.
+hardware:
+- GPU compatível com Vulkan

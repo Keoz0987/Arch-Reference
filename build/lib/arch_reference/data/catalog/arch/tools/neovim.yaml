@@ -1,0 +1,20 @@
+id: neovim
+name: Neovim
+category: Editores
+summary: Editor de texto modal extensível, fork moderno do Vim.
+tags:
+- editor
+- texto
+- codigo
+- programacao
+- vim
+- terminal
+packages:
+- name: neovim
+  repo: extra
+  role: essential
+docs:
+- title: Neovim
+  url: https://wiki.archlinux.org/title/Neovim
+notes: []
+hardware: []

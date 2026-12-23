@@ -1,0 +1,20 @@
+id: lutris
+name: Lutris
+category: Jogos
+summary: Gerenciador de jogos que integra Wine, emuladores e lojas em um só lugar.
+tags:
+- jogos
+- gaming
+- wine
+- launcher
+- emulador
+packages:
+- name: lutris
+  repo: extra
+  role: essential
+docs:
+- title: Gaming
+  url: https://wiki.archlinux.org/title/Gaming
+notes:
+- Pode usar runners próprios de Wine e Proton.
+hardware: []

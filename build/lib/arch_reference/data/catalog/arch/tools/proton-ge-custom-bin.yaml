@@ -1,0 +1,22 @@
+id: proton-ge-custom-bin
+name: Proton-GE
+category: Jogos / Compatibilidade
+summary: Build comunitária do Proton (GE) com patches e codecs adicionais para jogos Windows.
+tags:
+- jogos
+- gaming
+- proton
+- steam
+- windows
+- compatibilidade
+packages:
+- name: proton-ge-custom-bin
+  repo: aur
+  role: essential
+docs:
+- title: Steam
+  url: https://wiki.archlinux.org/title/Steam
+notes:
+- Disponível na AUR.
+- Deve ser selecionada como ferramenta de compatibilidade no Steam.
+hardware: []

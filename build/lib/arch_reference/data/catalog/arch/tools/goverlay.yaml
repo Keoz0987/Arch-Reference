@@ -1,0 +1,19 @@
+id: goverlay
+name: Goverlay
+category: Jogos / Monitoramento
+summary: Interface gráfica para configurar overlays Vulkan/OpenGL, como MangoHud e vkBasalt.
+tags:
+- jogos
+- gaming
+- overlay
+- mangohud
+- vkbasalt
+- configuracao
+packages:
+- name: goverlay
+  repo: extra
+  role: essential
+docs: []
+notes:
+- Depende das ferramentas de overlay instaladas para aplicar as configurações.
+hardware: []

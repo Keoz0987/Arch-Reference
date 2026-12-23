@@ -1,0 +1,27 @@
+id: mangohud
+name: MangoHud
+category: Jogos / Monitoramento
+summary: Overlay para monitorar FPS, temperatura e uso de CPU/GPU durante jogos.
+tags:
+- jogos
+- gaming
+- fps
+- overlay
+- monitoramento
+- desempenho
+packages:
+- name: mangohud
+  repo: extra
+  role: essential
+- name: lib32-mangohud
+  repo: multilib
+  role: recommended
+  note: Necessário para jogos de 32 bits (Steam/Proton).
+docs:
+- title: MangoHud
+  url: https://wiki.archlinux.org/title/MangoHud
+notes:
+- Pode ser habilitado por variável de ambiente ou opção de inicialização do jogo.
+- A versão de 32 bits é necessária para jogos 32-bit.
+hardware:
+- GPU com Vulkan ou OpenGL

@@ -1,0 +1,25 @@
+id: wine
+name: Wine
+category: Jogos / Compatibilidade
+summary: Camada de compatibilidade que executa programas e jogos Windows no Linux.
+tags:
+- jogos
+- gaming
+- windows
+- compatibilidade
+- wine
+packages:
+- name: wine
+  repo: extra
+  role: essential
+- name: wine-staging
+  repo: extra
+  role: optional
+  note: Variante com patches adicionais, sujeita a mais instabilidade.
+docs:
+- title: Wine
+  url: https://wiki.archlinux.org/title/Wine
+notes:
+- 'Não é um emulador: traduz chamadas do Windows para o Linux.'
+- A compatibilidade varia por aplicativo.
+hardware: []

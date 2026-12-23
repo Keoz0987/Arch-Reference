@@ -1,0 +1,16 @@
+id: fastfetch
+name: fastfetch
+category: Sistema / Informação
+summary: Exibe informações do sistema e do hardware no terminal.
+tags:
+- sistema
+- hardware
+- informacao
+- terminal
+packages:
+- name: fastfetch
+  repo: extra
+  role: essential
+docs: []
+notes: []
+hardware: []

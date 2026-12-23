@@ -1,0 +1,22 @@
+id: docker
+name: Docker
+category: Contêineres
+summary: Plataforma para criar e executar contêineres.
+tags:
+- container
+- docker
+- virtualizacao
+- servidor
+packages:
+- name: docker
+  repo: extra
+  role: essential
+- name: docker-compose
+  repo: extra
+  role: recommended
+docs:
+- title: Docker
+  url: https://wiki.archlinux.org/title/Docker
+notes:
+- O daemon do Docker precisa estar em execução para usar os contêineres.
+hardware: []

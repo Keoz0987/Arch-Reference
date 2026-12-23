@@ -1,0 +1,18 @@
+id: nvtop
+name: nvtop
+category: GPU / Monitoramento
+summary: Monitor de processos e uso de GPU para AMD, Intel e NVIDIA no terminal.
+tags:
+- gpu
+- monitoramento
+- nvidia
+- amd
+- intel
+- terminal
+packages:
+- name: nvtop
+  repo: extra
+  role: essential
+docs: []
+notes: []
+hardware: []

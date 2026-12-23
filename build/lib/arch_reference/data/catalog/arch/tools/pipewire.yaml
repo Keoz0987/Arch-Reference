@@ -1,0 +1,24 @@
+id: pipewire
+name: PipeWire
+category: Áudio
+summary: Servidor de áudio e vídeo de baixa latência, alternativa moderna ao PulseAudio.
+tags:
+- audio
+- som
+- pipewire
+- wireplumber
+- servidor
+packages:
+- name: pipewire
+  repo: extra
+  role: essential
+- name: wireplumber
+  repo: extra
+  role: essential
+  note: Gerenciador de sessão usado com o PipeWire.
+docs:
+- title: PipeWire
+  url: https://wiki.archlinux.org/title/PipeWire
+notes:
+- WirePlumber é o gerenciador de sessão padrão do PipeWire.
+hardware: []

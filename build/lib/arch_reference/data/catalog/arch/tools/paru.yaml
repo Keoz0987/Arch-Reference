@@ -1,0 +1,21 @@
+id: paru
+name: Paru
+category: Sistema / Pacotes
+summary: AUR helper com interface interativa, escrito em Rust.
+tags:
+- aur
+- pacote
+- repositorio
+- helper
+- paru
+packages:
+- name: paru
+  repo: aur
+  role: essential
+docs:
+- title: AUR helpers
+  url: https://wiki.archlinux.org/title/AUR_helpers
+notes:
+- Disponível na AUR; a instalação inicial costuma ser feita por build manual.
+- Facilita a instalação de outros pacotes da AUR.
+hardware: []

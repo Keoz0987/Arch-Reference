@@ -1,0 +1,19 @@
+id: btop
+name: btop
+category: Monitoramento
+summary: 'Monitor de recursos do sistema no terminal: CPU, memória, disco e rede.'
+tags:
+- monitoramento
+- sistema
+- cpu
+- memoria
+- disco
+- rede
+- terminal
+packages:
+- name: btop
+  repo: extra
+  role: essential
+docs: []
+notes: []
+hardware: []

@@ -1,0 +1,22 @@
+id: steam
+name: Steam
+category: Jogos
+summary: Cliente e loja de jogos da Valve; no Linux, executa jogos Windows via Proton.
+tags:
+- jogos
+- gaming
+- steam
+- proton
+- launcher
+packages:
+- name: steam
+  repo: multilib
+  role: essential
+  note: Requer o repositório multilib habilitado no Arch Linux.
+docs:
+- title: Steam
+  url: https://wiki.archlinux.org/title/Steam
+notes:
+- O pacote steam está no repositório multilib.
+- Proton é distribuído junto com o cliente Steam.
+hardware: []

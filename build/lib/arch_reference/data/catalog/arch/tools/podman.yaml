@@ -1,0 +1,18 @@
+id: podman
+name: Podman
+category: Contêineres
+summary: Gerenciador de contêineres sem daemon, compatível com a CLI do Docker.
+tags:
+- container
+- podman
+- docker
+- virtualizacao
+packages:
+- name: podman
+  repo: extra
+  role: essential
+docs:
+- title: Podman
+  url: https://wiki.archlinux.org/title/Podman
+notes: []
+hardware: []

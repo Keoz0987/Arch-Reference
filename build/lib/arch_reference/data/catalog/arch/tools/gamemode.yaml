@@ -1,0 +1,23 @@
+id: gamemode
+name: GameMode
+category: Jogos / Desempenho
+summary: Daemon que aplica ajustes de desempenho sob demanda enquanto um jogo está em execução.
+tags:
+- jogos
+- gaming
+- desempenho
+- performance
+- daemon
+packages:
+- name: gamemode
+  repo: extra
+  role: essential
+- name: lib32-gamemode
+  repo: multilib
+  role: recommended
+docs:
+- title: GameMode
+  url: https://wiki.archlinux.org/title/GameMode
+notes:
+- O jogo precisa solicitar o GameMode, por exemplo por opção de inicialização.
+hardware: []

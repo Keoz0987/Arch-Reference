@@ -1,0 +1,19 @@
+id: mission-center
+name: Mission Center
+category: Monitoramento
+summary: Monitor gráfico de uso de CPU, memória, disco, rede e GPU.
+tags:
+- monitoramento
+- sistema
+- cpu
+- memoria
+- disco
+- rede
+- gpu
+packages:
+- name: mission-center
+  repo: extra
+  role: essential
+docs: []
+notes: []
+hardware: []

@@ -1,0 +1,17 @@
+id: gpu-screen-recorder
+name: GPU Screen Recorder
+category: Vídeo / Gravação
+summary: Gravador de tela com aceleração de GPU, voltado a jogos.
+tags:
+- video
+- gravacao
+- captura
+- gpu
+- jogos
+packages:
+- name: gpu-screen-recorder
+  repo: extra
+  role: essential
+docs: []
+notes: []
+hardware: []

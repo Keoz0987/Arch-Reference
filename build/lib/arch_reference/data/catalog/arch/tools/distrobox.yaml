@@ -1,0 +1,19 @@
+id: distrobox
+name: Distrobox
+category: Contêineres
+summary: Executa outras distribuições Linux em contêineres integrados ao sistema hospedeiro.
+tags:
+- container
+- distrobox
+- virtualizacao
+- sistema
+packages:
+- name: distrobox
+  repo: extra
+  role: essential
+docs:
+- title: Distrobox
+  url: https://wiki.archlinux.org/title/Distrobox
+notes:
+- Requer um gerenciador de contêineres, como Podman ou Docker.
+hardware: []

@@ -1,0 +1,19 @@
+id: lact
+name: LACT
+category: GPU
+summary: Ferramenta de configuração e monitoramento de GPU para AMD, Intel e NVIDIA.
+tags:
+- gpu
+- driver
+- amdgpu
+- nvidia
+- monitoramento
+- overclock
+packages:
+- name: lact
+  repo: extra
+  role: essential
+docs: []
+notes:
+- Os recursos disponíveis dependem do driver e da GPU.
+hardware: []

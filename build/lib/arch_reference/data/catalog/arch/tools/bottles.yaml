@@ -1,0 +1,21 @@
+id: bottles
+name: Bottles
+category: Jogos / Compatibilidade
+summary: Gerenciador gráfico de prefixos Wine/Proton para instalar e executar programas Windows.
+tags:
+- jogos
+- gaming
+- wine
+- proton
+- windows
+- prefixo
+packages:
+- name: bottles
+  repo: aur
+  role: essential
+docs:
+- title: Bottles
+  url: https://wiki.archlinux.org/title/Bottles
+notes:
+- Disponível na AUR.
+hardware: []

@@ -1,0 +1,19 @@
+id: heroic-games-launcher-bin
+name: Heroic Games Launcher
+category: Jogos
+summary: Launcher de código aberto para jogos da Epic Games, GOG e Amazon Games.
+tags:
+- jogos
+- gaming
+- launcher
+- epic
+- gog
+- amazon
+packages:
+- name: heroic-games-launcher-bin
+  repo: aur
+  role: essential
+docs: []
+notes:
+- Disponível na AUR.
+hardware: []

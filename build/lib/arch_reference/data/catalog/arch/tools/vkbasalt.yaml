@@ -1,0 +1,23 @@
+id: vkbasalt
+name: vkBasalt
+category: Jogos / Gráficos
+summary: Camada de pós-processamento Vulkan com efeitos como SMAA, CAS e FXAA.
+tags:
+- jogos
+- gaming
+- vulkan
+- shader
+- graficos
+- overlay
+packages:
+- name: vkbasalt
+  repo: aur
+  role: essential
+- name: lib32-vkbasalt
+  repo: aur
+  role: recommended
+docs: []
+notes:
+- Disponível apenas na AUR; requer compilação ou um helper de AUR.
+hardware:
+- GPU com Vulkan

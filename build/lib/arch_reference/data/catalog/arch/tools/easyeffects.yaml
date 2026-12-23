@@ -1,0 +1,20 @@
+id: easyeffects
+name: EasyEffects
+category: Áudio
+summary: Efeitos de áudio para PipeWire, com equalizador, compressão e outros processadores.
+tags:
+- audio
+- som
+- equalizador
+- efeitos
+- pipewire
+packages:
+- name: easyeffects
+  repo: extra
+  role: essential
+docs:
+- title: EasyEffects
+  url: https://wiki.archlinux.org/title/EasyEffects
+notes:
+- Requer PipeWire em execução.
+hardware: []

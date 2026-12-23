@@ -1,0 +1,20 @@
+id: obs-studio
+name: OBS Studio
+category: Vídeo / Gravação
+summary: Software de gravação e transmissão de vídeo.
+tags:
+- video
+- gravacao
+- transmissao
+- streaming
+- captura
+- obs
+packages:
+- name: obs-studio
+  repo: extra
+  role: essential
+docs:
+- title: Open Broadcaster Software
+  url: https://wiki.archlinux.org/title/Open_Broadcaster_Software
+notes: []
+hardware: []
